@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Business Innovation Challenge</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+}
+
+.card{
+
+background:white;
+color:#222;
+padding:40px;
+width:700px;
+max-width:90%;
+border-radius:20px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.3);
+
+}
+
+h1{
+color:#2563eb;
+}
+
+.counter{
+
+margin-top:25px;
+font-size:25px;
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Business Innovation Challenge</h1>
+
+<p>
+You are a team of young entrepreneurs and business researchers.
+This study aims to identify a business problem and propose an innovative solution that can be tested through an experiment.
+</p>
+
+<p>
+Thank you for visiting and supporting our research project.
+Your participation helps us improve our study.
+</p>
+
+<div class="counter">
+
+Visitors:
+<span id="count">Loading...</span>
+
+</div>
+
+</div>
+
+<script>
+
+fetch("https://api.countapi.xyz/hit/businessinnovationchallenge2026/visits")
+
+.then(response=>response.json())
+
+.then(data=>{
+
+document.getElementById("count").innerHTML=data.value;
+
+});
+
+</script>
+
+</body>
+</html>
